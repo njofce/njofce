@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Nasi 👋
 
-<!--
-**njofce/njofce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Backend Engineer with 8+ years building scalable 
+infrastructure, payments systems, and data platforms. 
+Currently founder building financial infrastructure 
+and analytics R&D for public markets.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Multi-agent personalized analytics engine over SEC 
+  filings and public company data; secure multi-sig custody infrastructure on AWS Nitro Enclaves
+- Previously co-founded **Tokensight** — self-custodial DEX trading 
+  platform
+- Previously at **Diagonal Finance** — payments infrastructure for 
+  stablecoin instant payments and recurring subscriptions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+Backend: Python, Node.js, TypeScript, Java, Rust
+Cloud: AWS, Kubernetes, Terraform
+Data: PostgreSQL, Indexing pipelines, Flink, Beam
+Specialties: Payments infrastructure, distributed systems, smart contracts, EVM & Solana
