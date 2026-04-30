@@ -15,6 +15,9 @@ and analytics R&D for public markets.
 
 ## Stack
 Backend: Python, Node.js, TypeScript, Java, Rust
-Cloud: AWS, Kubernetes, Terraform
-Data: PostgreSQL, Indexing pipelines, Flink, Beam
+
+Cloud: AWS, Kubernetes, Terraform, ArgoCD, Prometheus, Datadog
+
+Data & Messaging: PostgreSQL, Kafka, RabbitMQ, Apache Flink, Apache Beam
+
 Specialties: Payments infrastructure, distributed systems, smart contracts, EVM & Solana
