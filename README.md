@@ -8,7 +8,7 @@ infrastructure, payments systems and data platforms.
   filings and public company data;
 - Secure multi-sig custody infrastructure on AWS Nitro Enclaves
 - PR review harness (verification and enforcement modes)
-- Cross cluster ops with Clium
+- Cross cluster ops with Cilium
 - Digital-twin solutions
 
 ## Previous Work
@@ -19,7 +19,7 @@ infrastructure, payments systems and data platforms.
 - Senior Platform Engineer at **Plenty** — Vertical farms
 
 ## Stack
-Backend: Python, Node.js, TypeScript, Java, Rust
+Backend: Python, Java, Node.js, TypeScript, Rust
 
 Cloud: AWS, Kubernetes, Terraform, Linux, ArgoCD, Prometheus, Datadog, Bare Metal
 
